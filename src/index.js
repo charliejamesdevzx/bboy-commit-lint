@@ -14,7 +14,8 @@ export { cleanMessage, MAX_MESSAGE_LENGTH, parseCommit } from './parser.js';
 // The default messages Git and common hosting services write.
 const MERGE =
   /^(?:Merge (?:branch|branches|tag|tags|commit|commits|remote-tracking branch|remote-tracking branches|pull request|HEAD|[0-9a-f]{7,64})|Merged in|Merged PR \d+:)(?: |$)/;
-const REVERT = /^(?:Revert|Reapply) ".+"$/;
+// GitHub adds the pull request number when it squashes a revert.
+const REVERT = /^(?:Revert|Reapply) ".+"(?: \(#\d+\))?$/;
 const FIXUP = /^(?:fixup|squash|amend)! \S/;
 
 /**

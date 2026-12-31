@@ -64,7 +64,7 @@ Some of these are stricter than the specification, which allows any type and any
 ### Commits that are not checked
 
 - Merges: in a range, any commit with more than one parent. Elsewhere, a message starting the way Git or a hosting service writes it, such as `Merge branch 'x'`.
-- Reverts with Git's own header, `Revert "…"` or `Reapply "…"`. The form `revert: …` is checked like any other type.
+- Reverts with Git's own header, `Revert "…"` or `Reapply "…"`, with or without the pull request number that GitHub adds, as in `Revert "…" (#13)`. The form `revert: …` is checked like any other type.
 - `fixup!`, `squash!` and `amend!` commits, because they are meant to be squashed. Set `allowFixup` to `false` to refuse them, for example in CI.
 
 ## Config
