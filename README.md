@@ -7,7 +7,7 @@ Check commit messages against [Conventional Commits 1.0.0](https://www.conventio
 Requires Node.js 22 or later. Checking a range also needs Git 2.24 or later.
 
 ```bash
-npm install --global github:charliejamesdevzx/bboy-commit-lint#v1.0.0
+npm install --global github:charliejamesdevzx/bboy-commit-lint#v1.0.1
 ```
 
 ## Command line
