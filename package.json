@@ -1,6 +1,6 @@
 {
   "name": "bboy-commit-lint",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check commit messages against Conventional Commits, as a CLI, library or commit-msg hook.",
   "keywords": [
     "conventional-commits",
